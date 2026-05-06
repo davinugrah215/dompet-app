@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Dompetku Simpel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bungkus">
+        <h1>💰 Dompetku</h1>
+
+        <div class="kotak-saldo">
+            <p>Sisa Uang Kamu:</p>
+            <h2 id="total-saldo">Rp 0</h2>
+        </div>
+
+        <form id="form-dompet">
+            <input type="text" id="ket" placeholder="Buat beli apa?" required>
+            <input type="number" id="nom" placeholder="Jumlah uang (Contoh: 10000)" required>
+            <select id="tipe">
+                <option value="masuk">Uang Masuk (Gaji/Dikasih)</option>
+                <option value="keluar">Uang Keluar (Jajan/Beli)</option>
+            </select>
+            <button type="submit">Catat Sekarang</button>
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Kegiatan</th>
+                    <th>Jumlah</th>
+                    <th>Jenis</th>
+                </tr>
+            </thead>
+            <tbody id="isi-tabel">
+                </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

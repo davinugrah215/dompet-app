@@ -1,0 +1,12 @@
+# Dompetku App
+Aplikasi pencatat keuangan sederhana menggunakan Node.js, Express, dan MySQL.
+
+## Fitur
+* Mencatat transaksi uang masuk/keluar.
+* Menyimpan data secara permanen di database MySQL.
+* Tampilan responsif.
+
+## Cara Menjalankan
+1. Nyalakan XAMPP (Apache & MySQL).
+2. Masuk ke folder `backend` dan jalankan `node server.js`.
+3. Buka `index.html` di browser.
